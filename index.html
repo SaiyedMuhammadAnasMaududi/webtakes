@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Outfit:wght@300;700;900&family=Playfair+Display:ital,wght@1,700;1,900&display=swap" rel="stylesheet">
+    <style>
+        :root { --main-blue: #0070FF; --deep-bg: #030303; }
+        html { scroll-behavior: smooth; }
+        body { 
+            background-color: var(--deep-bg); 
+            color: #ffffff; 
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .text-glow { text-shadow: 0 0 15px rgba(0, 112, 255, 0.5); }
+        .luxury-font { font-family: 'Playfair Display', serif; }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .reveal { animation: fadeInUp 0.8s ease-out forwards; }
+
+        .tier-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(0, 112, 255, 0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .tier-card:hover { 
+            border-color: var(--main-blue); 
+            background: rgba(0, 112, 255, 0.05);
+        }
+
+        .contact-box {
+            border: 1px solid var(--main-blue);
+            box-shadow: 0 0 30px rgba(0, 112, 255, 0.1);
+            background: linear-gradient(180deg, rgba(0,112,255,0.03) 0%, rgba(0,0,0,1) 100%);
+        }
+
+        /* Testimonial Feature */
+        .testimonial-glow {
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            background: rgba(255, 255, 255, 0.02);
+            box-shadow: inset 0 0 20px rgba(255, 255, 255, 0.02);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="min-h-[70vh] flex flex-col items-center justify-center text-center px-4 reveal">
+        <div class="mb-6">
+            <svg width="60" height="60" viewBox="0 0 40 40">
+                <rect width="40" height="40" rx="8" fill="#0070FF"/>
+                <path d="M10 14L15 26L20 14L25 26L30 14" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tight mb-2 text-glow" style="font-family: 'Outfit';">
+            WEB<span class="text-blue-500">TAKES</span>
+        </h1>
+        <div class="w-12 h-1 bg-blue-600 mb-6 rounded-full mx-auto"></div>
+        <p class="text-[10px] uppercase tracking-[0.5em] text-blue-400 font-bold opacity-80">Best Developer in the Vicinity</p>
+    </header>
+
+    <section class="py-16 px-6 max-w-xl mx-auto text-center reveal">
+        <p class="text-[13px] leading-relaxed text-gray-500 font-medium italic">
+            "Architecting digital sovereignty through surgical precision. We don't just build sites; we create your digital legacy."
+        </p>
+    </section>
+
+    <section class="py-20 px-6 max-w-5xl mx-auto reveal">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl luxury-font italic text-white mb-2">Exclusive Deals</h2>
+            <p class="text-[9px] text-blue-500 font-bold tracking-[0.3em] uppercase opacity-60">Reserved for the Ambitious</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="tier-card p-10 rounded-2xl">
+                <h3 class="text-[9px] font-bold text-gray-500 uppercase tracking-widest mb-4">Essential</h3>
+                <div class="text-2xl font-bold mb-6 italic text-blue-400">Rs. 4,000</div>
+                <ul class="text-[11px] space-y-3 text-gray-500 mb-8">
+                    <li>✦ Single Page Artistry</li>
+                    <li>✦ Mobile Architecture</li>
+                </ul>
+                <a href="#contact" class="block text-center py-3 bg-white text-black text-[10px] font-black uppercase tracking-widest rounded-lg hover:bg-blue-600 hover:text-white transition-all">Enquire</a>
+            </div>
+
+            <div class="tier-card p-10 rounded-2xl border-blue-500 bg-blue-600/5 relative">
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[8px] px-4 py-1 rounded-full font-black tracking-widest uppercase">Launch Offer</div>
+                <h3 class="text-blue-500 text-[9px] font-bold uppercase tracking-widest mb-4">Business Elite</h3>
+                <div class="text-3xl font-black mb-1 italic">Rs. 4,000</div>
+                <p class="text-[9px] text-gray-600 line-through mb-8 uppercase">Was Rs. 5,000</p>
+                <ul class="text-[11px] space-y-3 text-gray-200 mb-8 font-medium">
+                    <li>✦ 3 Premium Global Pages</li>
+                    <li>✦ Exclusive Domain Sync</li>
+                    <li>✦ High-Performance API</li>
+                </ul>
+                <a href="#contact" class="block text-center py-4 bg-blue-600 text-white text-[10px] font-black uppercase tracking-widest rounded-lg">Secure Now</a>
+            </div>
+
+            <div class="tier-card p-10 rounded-2xl">
+                <h3 class="text-gray-500 text-[9px] font-bold uppercase tracking-widest mb-4">Prestige</h3>
+                <div class="text-2xl font-bold mb-6 italic text-blue-400">Rs. 8,000</div>
+                <ul class="text-[11px] space-y-3 text-gray-500 mb-8">
+                    <li>✦ Multi-Page Enterprise</li>
+                    <li>✦ Custom High-Speed Graphics</li>
+                </ul>
+                <a href="#contact" class="block text-center py-3 border border-white/20 text-white text-[10px] font-black uppercase tracking-widest rounded-lg hover:bg-white hover:text-black transition-all">Upgrade</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-5xl mx-auto border-t border-white/5 reveal">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl md:text-3xl font-black uppercase tracking-[0.1em] text-white" style="font-family: 'Outfit';">Key Services</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-4 text-left">
+            <div class="p-4 border-l border-blue-600/20">
+                <h4 class="text-blue-500 text-[11px] font-black uppercase tracking-widest mb-2 italic">01. Visual Furnishing</h4>
+                <p class="text-[10px] text-gray-500 leading-relaxed uppercase tracking-tighter text-justify">Deep-layer shaders and glassmorphism designed for a high-wealth aesthetic.</p>
+            </div>
+            <div class="p-4 border-l border-blue-600/20">
+                <h4 class="text-blue-500 text-[11px] font-black uppercase tracking-widest mb-2 italic">02. Surgical Performance</h4>
+                <p class="text-[10px] text-gray-500 leading-relaxed uppercase tracking-tighter text-justify">Clean, hand-written scripts that ensure lightning-fast loading speeds.</p>
+            </div>
+            <div class="p-4 border-l border-blue-600/20">
+                <h4 class="text-blue-500 text-[11px] font-black uppercase tracking-widest mb-2 italic">03. Global Architecture</h4>
+                <p class="text-[10px] text-gray-500 leading-relaxed uppercase tracking-tighter text-justify">Fully responsive frameworks for iPhone, Android, and 4K Desktop.</p>
+            </div>
+            <div class="p-4 border-l border-blue-600/20">
+                <h4 class="text-blue-500 text-[11px] font-black uppercase tracking-widest mb-2 italic">04. API Precision</h4>
+                <p class="text-[10px] text-gray-500 leading-relaxed uppercase tracking-tighter text-justify">Advanced integration of Google Maps and custom communication tools.</p>
+            </div>
+            <div class="p-4 border-l border-blue-600/20">
+                <h4 class="text-blue-500 text-[11px] font-black uppercase tracking-widest mb-2 italic">05. Digital Sovereignty</h4>
+                <p class="text-[10px] text-gray-500 leading-relaxed uppercase tracking-tighter text-justify">Zero watermarks. Total asset ownership. You control your brand legacy.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 reveal flex flex-col items-center">
+        <h2 class="text-2xl md:text-3xl luxury-font italic text-white mb-8">Client Testimonial</h2>
+        <div class="max-w-2xl w-full testimonial-glow p-10 md:p-14 rounded-3xl text-center">
+            <p class="text-blue-500 text-[10px] font-black uppercase tracking-[0.4em] mb-6 italic">Sovereignty Secured</p>
+            <p class="text-sm md:text-base text-gray-300 leading-relaxed font-medium italic mb-6">
+                "WebTakes redefined our brand identity with a level of digital detail I didn't think was possible in our city. The surgical precision in their code made our site five times faster than our competitors, truly securing our digital legacy."
+            </p>
+            <p class="text-[10px] font-black text-white uppercase tracking-widest">— ARSALAN K. | VERIFIED ELITE CLIENT</p>
+        </div>
+    </section>
+
+    <section id="contact" class="py-32 px-6 flex justify-center items-center reveal">
+        <div class="w-full max-w-3xl contact-box rounded-[32px] p-12 md:p-20 text-center">
+            <h2 class="text-3xl md:text-5xl font-black tracking-tighter mb-10 text-white italic uppercase" style="font-family: 'Outfit';">SECURE THE LEGACY</h2>
+            
+            <div class="flex flex-col md:flex-row justify-center gap-10 md:gap-20 mb-12">
+                <div>
+                    <p class="text-[8px] text-blue-400 font-bold uppercase tracking-[0.4em] mb-3">Email Channel</p>
+                    <a href="mailto:webtakes50@gmail.com" class="text-base font-bold hover:text-blue-500 transition-all border-b border-white/10 hover:border-blue-500 pb-1 uppercase">webtakes50@gmail.com</a>
+                </div>
+                <div>
+                    <p class="text-[8px] text-blue-400 font-bold uppercase tracking-[0.4em] mb-3">Official Instagram</p>
+                    <a href="https://instagram.com/webtakes" target="_blank" class="text-base font-bold hover:text-blue-500 transition-all border-b border-white/10 hover:border-blue-500 pb-1 uppercase italic">@webtakes</a>
+                </div>
+            </div>
+
+            <p class="text-[10px] font-black text-white tracking-[0.5em] animate-pulse">DM IS ON INSTAGRAM — LET'S BEGIN.</p>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center">
+        <p class="text-[11px] font-medium italic mb-2 text-gray-600 tracking-wide">"Wishing you immense digital growth and prosperity."</p>
+        <p class="text-[8px] font-black tracking-[1.5em] text-blue-900 uppercase">WEBTAKES STUDIO 2026</p>
+    </footer>
+
+</body>
+</html>
